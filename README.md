@@ -5,7 +5,7 @@ A deep learning project that classifies 10 different hand gestures using a Convo
 ## Features
 - **CNN Model**: Custom PyTorch architecture (`model.py`) optimized for Grayscale hand gesture images.
 - **Interactive Web Interface**: Gradio-powered web app (`app.py`) allowing for instant testing via webcam or image upload.
-- **Gesture Variations**: Recognizes 10 classes including Palm, Fist, Thumb, Index, OK, etc.
+- **Gesture Variations**: Recognizes 10 classes including Palm, Fist,  OK, etc.
 
 ## Installation
 
