@@ -6,7 +6,7 @@ from dataset import get_transforms
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 model = GestureCNN(num_classes=10)
-
+#nothing
 classes = [
     "Palm", "L", "Fist", "Fist Moved", 
     "Thumb", "Index", "Ok", "Palm Moved", 
